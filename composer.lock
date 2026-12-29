@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "23c03244560f6dabd88611f8033753ed",
+    "content-hash": "929d29ff761afc082fc71d343b991a06",
     "packages": [
         {
             "name": "braga/enginerule",
@@ -4345,8 +4345,11 @@
         "php": ">=8.3",
         "ext-json": "*",
         "ext-mbstring": "*",
-        "ext-iconv": "*"
+        "ext-iconv": "*",
+        "ext-pdo": "*"
     },
-    "platform-dev": {},
+    "platform-dev": {
+        "ext-dom": "*"
+    },
     "plugin-api-version": "2.11.0"
 }

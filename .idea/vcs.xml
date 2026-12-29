@@ -3,5 +3,7 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../BragaDB" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../BragaDaoGenerator" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../BragaWidgets" vcs="Git" />
   </component>
 </project>
