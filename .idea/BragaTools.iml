@@ -56,5 +56,8 @@
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="BragaWidgets" />
+    <orderEntry type="module" module-name="BragaDB" />
+    <orderEntry type="module" module-name="BragaDaoGenerator" />
   </component>
 </module>

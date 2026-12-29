@@ -2,7 +2,10 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/../BragaDB/.idea/BragaDB.iml" filepath="$PROJECT_DIR$/../BragaDB/.idea/BragaDB.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../BragaDaoGenerator/.idea/BragaDaoGenerator.iml" filepath="$PROJECT_DIR$/../BragaDaoGenerator/.idea/BragaDaoGenerator.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/BragaTools.iml" filepath="$PROJECT_DIR$/.idea/BragaTools.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../BragaWidgets/.idea/BragaWidgets.iml" filepath="$PROJECT_DIR$/../BragaWidgets/.idea/BragaWidgets.iml" />
     </modules>
   </component>
 </project>
