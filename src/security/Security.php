@@ -21,7 +21,7 @@ use Monolog\Level;
 use Throwable;
 /**
  * @author Toamsz Gajewski
- * error prefix BR:910
+ * error prefix BR:214
  */
 class Security
 {
@@ -99,13 +99,13 @@ class Security
 			}
 			else
 			{
-				throw new AuthenticationExcepion("BR:91001 Błąd parsowania tokenu", 91001);
+				throw new AuthenticationExcepion("BR:21401 Błąd parsowania tokenu", 21401);
 			}
 		}
 		catch(InvalidTokenStructure $e)
 		{
 			BaseLogger::exception($e);
-			throw new AuthenticationExcepion("BR:91010 Błąd parsowania tokenu", 91010);
+			throw new AuthenticationExcepion("BR:21410 Błąd parsowania tokenu", 21410);
 		}
 	}
 	// -----------------------------------------------------------------------------------------------------------------
@@ -129,7 +129,7 @@ class Security
 			}
 			else
 			{
-				throw new AuthenticationExcepion("BR:91002 Nieobsługiwany algorytm weryfikacji tokenu", 91002);
+				throw new AuthenticationExcepion("BR:21402 Nieobsługiwany algorytm weryfikacji tokenu", 21402);
 			}
 			$key = InMemory::plainText($this->config->getPublicKey($token->headers()->get("kid")));
 			$v = new Validator();
@@ -156,17 +156,17 @@ class Security
 			{
 				BaseLogger::exception($e, Level::Critical, [
 					"couse" => json_encode($e->violations(), JSON_PRETTY_PRINT) ]);
-				throw new AuthenticationExcepion("BR:91003 Błąd weryfikacji tokenu", 91003);
+				throw new AuthenticationExcepion("BR:21403 Błąd weryfikacji tokenu", 21403);
 			}
 			catch(Throwable $e)
 			{
 				BaseLogger::exception($e);
-				throw new AuthenticationExcepion("BR:91009 Błąd weryfikacji tokenu", 91009);
+				throw new AuthenticationExcepion("BR:21409 Błąd weryfikacji tokenu", 21409);
 			}
 		}
 		else
 		{
-			throw new AuthenticationExcepion("BR:91004 Błędny typ tokenu", 91004);
+			throw new AuthenticationExcepion("BR:21404 Błędny typ tokenu", 21404);
 		}
 	}
 	// -----------------------------------------------------------------------------------------------------------------
@@ -186,7 +186,7 @@ class Security
 				return $matches[1];
 			}
 		}
-		throw new AuthenticationExcepion("BR:91005 Brak tokenu bearer w nagłówku Authorization", 90205);
+		throw new AuthenticationExcepion("BR:21405 Brak tokenu bearer w nagłówku Authorization", 21405);
 	}
 	// -----------------------------------------------------------------------------------------------------------------
 	/**
@@ -228,7 +228,7 @@ class Security
 		BaseLogger::debug("Brak nagłówka Authorization", [
 			"headers" => json_encode(apache_request_headers(), JSON_PRETTY_PRINT),
 			"_SERVER" => json_encode($_SERVER, JSON_PRETTY_PRINT) ]);
-		throw new AuthenticationExcepion("BR:91006 Brak nagłówka Authorization", 91006);
+		throw new AuthenticationExcepion("BR:21406 Brak nagłówka Authorization", 21406);
 	}
 	// -----------------------------------------------------------------------------------------------------------------
 	/**
@@ -274,12 +274,12 @@ class Security
 				}
 				if(!$check)
 				{
-					throw new AuthorizationException("BR:91007 Brak dostępu", 91007);
+					throw new AuthorizationException("BR:21407 Brak dostępu", 21407);
 				}
 			}
 			else
 			{
-				throw new AuthorizationException("BR:91008 Błąd autoryzacji", 91008);
+				throw new AuthorizationException("BR:21408 Błąd autoryzacji", 21408);
 			}
 		}
 	}

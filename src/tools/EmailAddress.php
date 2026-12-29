@@ -6,7 +6,7 @@ use braga\tools\exception\BadEmailAdress;
  * Created on 14 wrz 2013 19:02:13
  * @author Tomasz Gajewski
  * @package frontoffice
- * error prefix HT:100
+ * error prefix BR:206
  * EmailAddress
  * klasa przeznaczona do przechowywania adresów emailowych
  * wykorzystywanych do wysyłania poczty poprzez SMTP
@@ -31,7 +31,7 @@ class EmailAddress
 		}
 		else
 		{
-			throw new BadEmailAdress("BT:10301 Błąd utworzenia obiektu Email. Adres email jest wymagany {" . $fullName . "}");
+			throw new BadEmailAdress("BR:20601 Błąd utworzenia obiektu Email. Adres email jest wymagany {" . $fullName . "}", 20601);
 		}
 	}
 	// -------------------------------------------------------------------------

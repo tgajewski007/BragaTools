@@ -13,7 +13,7 @@ use Monolog\Level;
 use Psr\Http\Message\ResponseInterface;
 /**
  * Created 04.02.2024 13:13
- * error prefix BT:110
+ * error prefix BR:202
  * @autor Tomasz Gajewski
  */
 abstract class RestClient
@@ -179,7 +179,7 @@ abstract class RestClient
 		$json = $res->getBody()->getContents();
 		if(empty($json) && !empty($class))
 		{
-			throw new BragaException("BT:11001 Pusta odpowiedż: " . $res->getStatusCode() . " " . $res->getReasonPhrase(), 11001);
+			throw new BragaException("BR:20201 Pusta odpowiedż: " . $res->getStatusCode() . " " . $res->getReasonPhrase(), 20201);
 		}
 		if($res->getStatusCode() == $successCode)
 		{
@@ -211,7 +211,7 @@ abstract class RestClient
 		$json = $res->getBody()->getContents();
 		if(empty($json) && !empty($class))
 		{
-			throw new BusinesException("BT:11002 Pusta odpowiedż: " . $res->getStatusCode() . " " . $res->getReasonPhrase(), 11002);
+			throw new BusinesException("BR:20202 Pusta odpowiedż: " . $res->getStatusCode() . " " . $res->getReasonPhrase(), 20202);
 		}
 		if($res->getStatusCode() == $successCode)
 		{
@@ -228,7 +228,7 @@ abstract class RestClient
 		$json = $res->getBody()->getContents();
 		if(empty($json))
 		{
-			throw new BusinesException("BT:11003 Pusta odpowiedż: " . $res->getStatusCode() . " " . $res->getReasonPhrase(), 11003);
+			throw new BusinesException("BR:20203 Pusta odpowiedż: " . $res->getStatusCode() . " " . $res->getReasonPhrase(), 20203);
 		}
 		if($res->getStatusCode() == $successCode)
 		{
@@ -246,12 +246,11 @@ abstract class RestClient
 		if(count($resError->error) > 0)
 		{
 			$err = reset($resError->error);
-			preg_match('/\d+/', $err->number ?? $err->description, $matches);
-			throw new BusinesException($err->number . " " . $err->description, $matches[0] ?? "-1");
+			throw new BusinesException("BR:20204 " . $err->number . " " . $err->description, 20204);
 		}
 		else
 		{
-			throw new BragaException("BT:11003 Błąd HTTP: {$code} {$message}", 11003);
+			throw new BragaException("BR:20205 Błąd HTTP: {$code} {$message}", 20205);
 		}
 	}
 	// -----------------------------------------------------------------------------------------------------------------

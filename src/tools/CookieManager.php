@@ -38,7 +38,7 @@ class CookieManager
 		}
 		else
 		{
-			throw new Exception("BT:10201 Header already sends");
+			throw new \braga\tools\exception\BragaException("BR:20501 Header already sends", 20501);
 		}
 	}
 	// -------------------------------------------------------------------------

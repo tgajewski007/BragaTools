@@ -5,7 +5,7 @@ use braga\tools\tools\JsonSerializer;
 use CoderCat\JWKToPEM\JWKConverter;
 /**
  * @author tgaje
- * error prefix BR:916
+ * error prefix BR:211
  */
 class Jwk
 {
@@ -39,7 +39,7 @@ class Jwk
 		}
 		else
 		{
-			throw new NoRecordFoundException("BR:91601 Key not found", 91601);
+			throw new NoRecordFoundException("BR:21101 Key not found", 21101);
 		}
 	}
 	// -----------------------------------------------------------------------------------------------------------------

@@ -26,7 +26,7 @@ class UploadFileManagerAjax extends UploadFileManager
 		$retval->setInputFromPost(PostChecker::get($postName));
 		if(mb_strlen($retval->getInputFromPost()) < 8)
 		{
-			throw new UploadMangerException("BT:10004 File not transmited", 10004);
+			throw new UploadMangerException("BR:21001 File not transmited", 21001);
 		}
 		$retval->decodeAndSetContent();
 		$retval->decodeAndSetMime();
@@ -41,14 +41,14 @@ class UploadFileManagerAjax extends UploadFileManager
 		$startPos = strpos($this->getInputFromPost(), ';base64,');
 		if(false === $startPos)
 		{
-			throw new Exception("BT::10005 Transmision error, see log");
+			throw new \braga\tools\exception\BragaException("BR:21002 Transmision error, see log", 21002);
 		}
 		$startPos += +strlen(';base64,');
 		$contentBase64 = substr($this->getInputFromPost(), $startPos);
 		$content = base64_decode($contentBase64);
 		if(false === $content)
 		{
-			throw new Exception("BT::10006 Transmision error: error decode content from base64");
+			throw new \braga\tools\exception\BragaException("BR:21003 Transmision error: error decode content from base64", 21003);
 		}
 		$this->setContent($content);
 	}

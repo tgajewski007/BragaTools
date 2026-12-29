@@ -82,7 +82,7 @@ abstract class Controler extends BaseRestController
 		}
 		else
 		{
-			throw new BragaException("BT:10401 Akcja " . $action . " nie jest obsługiwana ", 10401);
+			throw new BragaException("BR:20401 Akcja " . $action . " nie jest obsługiwana ", 20401);
 		}
 	}
 	// -----------------------------------------------------------------------------------------------------------------
@@ -100,7 +100,7 @@ abstract class Controler extends BaseRestController
 		}
 		else
 		{
-			throw new BragaException("BT:10402 Akcja " . $action . " jest już zarejestrowana ", 10402);
+			throw new BragaException("BR:20402 Akcja " . $action . " jest już zarejestrowana ", 20402);
 		}
 	}
 	// -----------------------------------------------------------------------------------------------------------------

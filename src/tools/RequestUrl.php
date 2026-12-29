@@ -19,7 +19,7 @@ class RequestUrl
 		}
 		else
 		{
-			throw new NoRecordFoundException("Index not found");
+			throw new NoRecordFoundException("BR:20701 Index not found", 20701);
 		}
 	}
 	// -----------------------------------------------------------------------------------------------------------------

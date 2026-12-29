@@ -17,7 +17,7 @@ trait OAuth2PublicKey
 		}
 		else
 		{
-			throw new CantRetrivePublicKeyException("BR:89201 Cant retrive public key", 89201);
+			throw new CantRetrivePublicKeyException("BR:21201 Cant retrive public key", 21201);
 		}
 	}
 	// -----------------------------------------------------------------------------------------------------------------

@@ -11,7 +11,7 @@ use Throwable;
 
 /**
  * Created on 26 lut 2018 17:49:06
- * error prefix OD:200
+ * error prefix BR:201
  * @author Tomasz Gajewski
  * @package
  *
@@ -197,7 +197,7 @@ abstract class BaseRestController
 		if(empty($jsonString))
 		{
 			$this->loggerClassNama::alert($_SERVER["REQUEST_URI"] . " importFromJson(pusty string)", array());
-			throw new BragaException("BT:10101 Nie przekazano poprawnej struktury danych JSON");
+			throw new BragaException("BR:20101 Nie przekazano poprawnej struktury danych JSON", 20101);
 		}
 		else
 		{
@@ -209,7 +209,7 @@ abstract class BaseRestController
 				{
 					$this->loggerClassNama::alert($_SERVER["REQUEST_URI"] . " Błąd parsowania", array(
 						"string" => $jsonString ));
-					throw new BragaException("BT:10102 Błąd parsowania danych wejściowych");
+					throw new BragaException("BR:20102 Błąd parsowania danych wejściowych", 20102);
 				}
 			}
 			return $retval;

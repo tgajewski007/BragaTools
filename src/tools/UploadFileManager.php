@@ -44,17 +44,17 @@ class UploadFileManager
 				}
 				else
 				{
-					throw new UploadMangerException("BT:10001 File not uploaded", 10001);
+					throw new UploadMangerException("BR:20901 File not uploaded", 20901);
 				}
 			}
 			else
 			{
-				throw new UploadMangerException("BT:10002 Transmision error: " . $_FILES[$postName]["error"], 10002);
+				throw new UploadMangerException("BR:20902 Transmision error: " . $_FILES[$postName]["error"], 20902);
 			}
 		}
 		else
 		{
-			throw new UploadMangerException("BT:10003 File not transmited", 10003);
+			throw new UploadMangerException("BR:20903 File not transmited", 20903);
 		}
 	}
 	// -------------------------------------------------------------------------

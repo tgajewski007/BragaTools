@@ -26,7 +26,7 @@ trait OAuth2Token
 		}
 		else
 		{
-			throw new AuthenticationExcepion("BR:91201 Błąd parsowania tokenu", 91201);
+			throw new AuthenticationExcepion("BR:21301 Błąd parsowania tokenu", 21301);
 		}
 	}
 	// -----------------------------------------------------------------------------------------------------------------
@@ -50,7 +50,7 @@ trait OAuth2Token
 		}
 		else
 		{
-			throw new CantRetriveTokenException("BR:73101 Cant retrive token from auth server", 73101);
+			throw new CantRetriveTokenException("BR:21302 Cant retrive token from auth server", 21302);
 		}
 	}
 	// -----------------------------------------------------------------------------------------------------------------

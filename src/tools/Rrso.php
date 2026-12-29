@@ -29,14 +29,14 @@ class Rrso
 				$bestGuess = $rate;
 				if($bestGuess == -1 || $bestGuess <= 0)
 				{
-					throw new Exception("BR:13001 RRSO znajduje się poza zakresem dopuszczalnych obliczeń");
+					throw new \braga\tools\exception\BragaException("BR:20801 RRSO znajduje się poza zakresem dopuszczalnych obliczeń", 20801);
 				}
 			}
 			return round($bestGuess, 2);
 		}
 		if($bestGuess == -1 || $bestGuess <= 0)
 		{
-			throw new Exception("BR:13001 RRSO znajduje się poza zakresem dopuszczalnych obliczeń");
+			throw new \braga\tools\exception\BragaException("BR:20802 RRSO znajduje się poza zakresem dopuszczalnych obliczeń", 20802);
 		}
 		return round($bestGuess, 2);
 	}

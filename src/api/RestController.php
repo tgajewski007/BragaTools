@@ -71,7 +71,7 @@ class RestController extends BaseRestController
 			}
 		}
 		$this->loggerClassNama::error(self::HTTP_STATUS_405_METHOD_NOT_ALLOWED, [ "REQUEST_METHOD" => $_SERVER["REQUEST_METHOD"], "REQUEST_URI" => $_SERVER["REQUEST_URI"], "parsedUri" => JsonSerializer::toJson($this) ]);
-		throw new MethodNotAllowedException("BR:92001 Method not allowed {$_SERVER["REQUEST_METHOD"]}: {$_SERVER["REQUEST_URI"]}", 92001);
+		throw new MethodNotAllowedException("BR:20301 Method not allowed {$_SERVER["REQUEST_METHOD"]}: {$_SERVER["REQUEST_URI"]}", 20301);
 	}
 	// -----------------------------------------------------------------------------------------------------------------
 	private function cleanMatches($param)
