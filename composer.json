@@ -30,7 +30,8 @@
     "ext-pdo": "*"
   },
   "require-dev": {
-    "phpunit/phpunit": "@stable"
+    "phpunit/phpunit": "@stable",
+    "ext-dom": "*"
   },
   "minimum-stability": "stable"
 }
